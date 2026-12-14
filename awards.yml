@@ -222,3 +222,23 @@
     - Judith Redoli Granados (Supervisor)
   description: "1997 Innovation and Development Award in the field of Information Technology for the Final Degree Project carried out by Ignacio de Miguel Jiménez entitled 'Diseño del Canal de Retorno de una Red de Televisión por Cable', supervised by Judith Redoli Granados. Awarded by the Department of Industry, Trade, and Tourism of the Junta de Castilla y León, the Confederation of Business Organizations of Castilla y León, the Universidad de Valladolid, and the Official Chamber of Commerce and Industry of Valladolid"
   date: "1997"
+
+- image: /images/awards/award.webp
+  title: "First Prize in the Young Talent Category at the IV Castilla y León Automotive and Mobility Awards Gala, awarded to the Final Degree Project entitled 'Diseño y despliegue de una red móvil 5G privada Standalone (SA) basada en software libre'"
+  subtitle: "Regional award"
+  path: https://www.facyl.es/iv-gala-automocion-y-mov-cyl/
+  author:
+    - Diego García Hernández
+    - Juan Carlos Aguado Manzano (Supervisor)
+  description: "First Prize in the Young Talent Category at the IV Castilla y León Automotive and Mobility Awards Gala, awarded to the Final Degree Project carried out by Diego García Hernández, entitled 'Diseño y despliegue de una red móvil 5G privada Standalone (SA) basada en software libre', under the supervision of Juan Carlos Aguado Manzano.The awards are institutionally sponsored by the Instituto para la Competitividad Empresarial de Castilla y León (ICECYL), CAJAMAR, Adecco and ENERJOIN, with the collaboration of BENTELER and Streparava"
+  date: "2026"
+
+- image: /images/awards/award.webp
+  title: "2025 'Valladolid, Smart and Climate-Neutral City'Award for Best Final Degree Projec 'Implementación de una red 5G con una SDR BladeRF y su entorno de experimentación'"
+  subtitle: "Local award"
+  path: https://fundacion.uva.es/noticias/premios-tfg-tfm-2025/
+  author:
+    - Lorena Gómez Diego
+    - Juan Carlos Aguado Manzano (Supervisor)
+  description: "2025 Final Degree Project and Master's Thesis Awards 'Valladolid, Smart and Climate-Neutral City', awarded by the Ayuntamiento de Valladolid and the Universidad de Valladolid, with the collaboratin of the Agencia de Desarrollo e Innovación and the Fundación UVa. The Second Runner-Up Prize (Accésit) was awarded to Lorena Gómez Diego for her Final Degree Project entitled 'Implementación de una red 5G con una SDR BladeRF y su entorno de experimentación' supervised by Juan Carlos Aguado Manzano"
+  date: "2025"
