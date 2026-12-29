@@ -11,9 +11,9 @@ page-layout: full
 ::: {.g-col-12 .g-col-md-7}
 
 
-The **Optical Communications Group (GCO)** at **[Universidad de Valladolid](https://www.uva.es)** has carried out, since its creation, extensive activity in the field of basic research on optical components, later expanding into the **design of optical networks**, and more recently addressing other areas such as **radio communications**, **vehicular communications** and **wireless localization systems**. Thus, new lines of work have progressively opened in various areas. 
+The **Optical Communications Group (GCO-UVa)** at the **[Universidad de Valladolid](https://www.uva.es)** has pursued a broad research programme since its establishment. Initially focused on fundamental research into optical components, its activities gradually expanded to the **design and development of optical communication networks** and, more recently, to other fields such as **radiocommunications**, **vehicular communications and intelligent transportation systems**, and **wireless localization**. This evolution has led to the development of new research lines and a progressively broader, multidisciplinary scope.
 
-The group currently works in five core areas: **optical communication networks**, **vehicular communications**, **radio communications**, **rehabilitation technologies**, and **educational innovation**. In this regard, the group has always been concerned with researching improvements in **teaching–learning processes**, developing various projects focused on educational support software and the improvement of teaching materials.
+The group’s current research focuses on five main areas: **optical communications and networking**, **vehicular communications and intelligent transportation systems**, **radiocommunications**, **rehabilitation technologies and digital health**, and **educational innovation**. Alongside its technological research, the group has maintained a strong commitment to improving **teaching and learning processes**, through projects aimed at developing educational support software and enhancing teaching materials.
 
 **Contact:** Prof. Evaristo J. Abril: <ejabril@tel.uva.es>
 

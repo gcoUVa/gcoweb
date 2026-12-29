@@ -10,12 +10,11 @@ page-layout: full
 
 ::: {.g-col-12 .g-col-md-7}
 
+El **Grupo de Comunicaciones Ópticas (GCO-UVa)** de la **[Universidad de Valladolid](https://www.uva.es)** ha desarrollado una amplia actividad investigadora desde su creación. Inicialmente centrado en la investigación fundamental sobre componentes ópticos, su actividad se fue ampliando progresivamente al **diseño y desarrollo de redes de comunicaciones ópticas** y, más recientemente, a otros campos como las **radiocomunicaciones**, las **comunicaciones vehiculares y los sistemas inteligentes de transporte**, y los **sistemas de localización inalámbrica**. Esta evolución ha propiciado la apertura de nuevas líneas de investigación y una actividad cada vez más amplia y multidisciplinar.
 
-El **Grupo de Comunicaciones Ópticas (GCO)** de la **[Universidad de Valladolid](https://www.uva.es)** ha llevado a cabo, desde su creación, una amplia actividad en el campo de la investigación básica sobre componentes ópticos, ampliándose posteriormente al **diseño de redes ópticas** y, más recientemente, abordando otras áreas como las **comunicaciones por radio**, **las comunicaciones vehiculares** y los **sistemas de localización inalámbrica**. Así, se han ido abriendo progresivamente nuevas líneas de trabajo en diversas áreas. 
+Actualmente, la investigación del grupo se centra en cinco áreas principales: **comunicaciones y redes ópticas**, **comunicaciones vehiculares y sistemas inteligentes de transporte**, **radiocomunicaciones**, **tecnologías de rehabilitación y salud digital**, e **innovación educativa**. Junto con su investigación tecnológica, el grupo ha mantenido un firme compromiso con la mejora de los **procesos de enseñanza y aprendizaje**, mediante proyectos orientados al desarrollo de software de apoyo educativo y a la mejora de los materiales docentes.
 
-Actualmente, el grupo trabaja en cinco áreas principales: **redes de comunicaciones ópticas**, **comunicaciones vehiculares**, **comunicaciones por radio**, **tecnologías de rehabilitación** e **innovación educativa**. En este sentido, el grupo siempre se ha preocupado por investigar mejoras en los **procesos de enseñanza-aprendizaje**, desarrollando diversos proyectos centrados en software de apoyo educativo y la mejora de los materiales didácticos.
-
-**Contacto:** Prof. Evaristo J. Abril: <ejabril@tel.uva.es>
+**Contacto:** Prof. Evaristo J. Abril <ejabril@tel.uva.es>
 
 <p align="right">[Más detalles »](/more-about-es.qmd)</p>
 
