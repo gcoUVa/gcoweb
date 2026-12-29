@@ -1,10 +1,10 @@
-- path: https://portaldelaciencia.uva.es/investigadores/767375/detalle?lang=es
-  image: /images/headshots/camilo-anzola.jpg
+- path: https://portaldelaciencia.uva.es/investigadores/767375/detalle?lang=en
+  image: /images/headshots/avatar.png
   title: "Camilo ANZOLA-ROJAS"
   lastname: "Anzola"
   subtitle: "PhD Student"
-  #started: "2020"
-  #ended: "" 
+  started: "2020"
+  ended: "2026" 
 # [Coordinator][Full Professor][Associate Professor][Assistant Professor]
 # [PhD Student][Master's Student][Undergraduate]
 # [Visiting Scholar][Visiting Student]

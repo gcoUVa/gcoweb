@@ -1,10 +1,10 @@
 
-- path: https://portalcienciaytecnologia.jcyl.es/financiaciones?grupoId=25337&lang=en
+- path: https://portaldelaciencia.uva.es/grupos/10998/financiacion?lang=en
   image: /images/results/funding.jpg
   title: "FUNDING<br> (projects, contracts...)"
   subtitle: "(Opens in a new tab)"
    
-- path: https://portalcienciaytecnologia.jcyl.es/financiaciones?grupoId=25337&lang=en&tipoComunId=PROYECTO
+- path: https://portaldelaciencia.uva.es/grupos/10998/financiacion?tipoComunId=PROYECTO&lang=en
   image: /images/results/research-projects.jpg
   title: "List of RESEARCH PROJECTS<br> (present and past)"
   subtitle: "(Opens in a new tab)"
@@ -24,7 +24,7 @@
   title: "List of PATENTS"
   subtitle: "(Opens in a new tab)"
 
-- path: https://portaldelaciencia.uva.es/grupos/10998/colaboracion/?lang=en
+- path: https://portaldelaciencia.uva.es/grupos/10998/colaboracion?lang=en
   image: /images/results/collaborations.jpg
   title: "List of COLLABORATIONS<br> (researchers and institutions)"
   subtitle: "(Opens in a new tab)"
