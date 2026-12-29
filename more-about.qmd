@@ -10,11 +10,6 @@ page-layout: full
 
 ::: {.g-col-12 .g-col-md-7}
 
----
-title: "History of the Optical Communications Group (GCO-UVa)"
-lang: en
----
-
 The **Optical Communications Group (GCO-UVa)** at the **[Universidad de Valladolid](https://www.uva.es)** has developed a broad and multidisciplinary research activity since its beginnings, evolving from its original expertise in optical communication components towards the design, optimization, management and application of advanced communication networks and information technologies. Throughout its history, the group has combined fundamental research, algorithm development, experimental validation and technology transfer, maintaining close collaborations with universities, research centres, public institutions and industrial partners.
 
 The group's initial research focused on the **characterization of optical components and their applications in optical communication systems**. This expertise provided the foundations for a new research direction launched in the late 1990s, devoted to the analysis, design and optimization of optical communication networks. Initially, the group investigated the optimal placement of optical components within network infrastructures. Its research subsequently evolved towards the design of **Wavelength-Routed Optical Networks (WRONs)**, addressing fundamental problems such as virtual topology design, routing and wavelength assignment (RWA), and network resource optimization. The group developed efficient algorithms and computational techniques, including genetic algorithms and ant colony optimization, to solve both static and dynamic network design problems.
