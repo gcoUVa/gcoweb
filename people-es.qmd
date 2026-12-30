@@ -55,8 +55,8 @@ listing:
       started: "Comienzo"
       ended: "Fin"
   contents: # More recent first
-    - people/camilo-anzola-es.yml
     - people/alonso-alonso-es.yml
+    - people/camilo-anzola-es.yml
     - people/maryam-masoumi-es.yml 
     - people/soheil-hosseini-es.yml
     - people/lidia-ruiz-es.yml   
