@@ -1,6 +1,6 @@
 ---
 title: "Vehicular Communications"
-description: "Advancing vehicular communications"
+description: "Connected and intelligent mobility"
 order: 2
 lang: en
 image: "/images/research/featured-vehicular.jpg"
@@ -24,7 +24,7 @@ listing:
 
 ## Overview
 
-Vehicular communications are very nice. 
+GCO-UVa researches communication technologies and systems for connected and cooperative vehicles, with a particular focus on their application in intelligent transportation systems. Its research activities cover wireless communications between vehicles and with infrastructure (V2X), the development and evaluation of connectivity solutions to improve road safety, traffic efficiency and mobility, as well as the integration of these technologies into future intelligent and connected transportation environments.
 
 ## Featured news
 

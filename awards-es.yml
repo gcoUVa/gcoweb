@@ -1,4 +1,57 @@
 - image: /images/awards/award.webp
+  title: "Primer Premio en categoría de talento joven de la IV Gala de Automoción y Movilidad de Castilla y León, al Proyecto Fin de Grado «Diseño y despliegue de una red móvil 5G privada Standalone (SA) basada en software libre»"
+  subtitle: "Premio regional"
+  path: https://www.facyl.es/iv-gala-automocion-y-mov-cyl/
+  author:
+    - Diego García Hernández
+    - Juan Carlos Aguado Manzano (Tutor)
+  description: "Primer Premio en categoría de talento joven de la IV Gala de Automoción y Movilidad de Castilla y León, al Proyecto Fin de Carrera realizado Diego García Hernández bajo el título «Diseño y despliegue de una red móvil 5G privada Standalone (SA) basada en software libre», tutorizado por Juan Carlos Aguado Manzano. Los premios, que cuentan con el patrocinio institucional del Instituto para la Competitividad Empresarial de Castilla y León (ICECYL), CAJAMAR, Adecco y ENERJOIN, y la colaboración de BENTELER y Streparava"
+  date: "2026"
+
+- image: /images/awards/award.webp
+  title: "Premio a Trabajo Fin de Grado 'Valladolid, Ciudad Inteligente y Climáticamente Neutra' 2025, al Proyecto Fin de Grado «Implementación de una red 5G con una SDR BladeRF y su entorno de experimentación»"
+  subtitle: "Premio local"
+  path: https://fundacion.uva.es/noticias/premios-tfg-tfm-2025/
+  author:
+    - Lorena Gómez Diego
+    - Juan Carlos Aguado Manzano (Tutor)
+  description: "Premios a Trabajos Fin de Grado y Fin de Máster 'Valladolid, Ciudad Inteligente y Climáticamente Neutra' 2025 entregados por el Ayuntamiento de Valladolid y la Universidad de Valladolid, con la colaboración de la Agencia de Desarrollo e Innovación y de la Fundación UVa. El Segundo Premio Accésit fue galardonado al Proyecto Fin de Carrera realizado Lorena Gómez Diego bajo el título «Implementación de una red 5G con una SDR BladeRF y su entorno de experimentación», tutorizado por Juan Carlos Aguado Manzano" 
+  date: "2025"
+  
+- image: /images/awards/award.webp
+  title: "Premio al Mejor Artículo de Estudiante (EuCNC & 6G Summit 2023)"
+  subtitle: "International award"
+  path:
+  author:
+    - Catalina Stan
+    - Simon Rommel
+    - Ignacio de Miguel
+    - Juan José Vegas Olmos
+    - Ramón J. Durán Barroso
+    - Idelfonso Tafur Monroy
+  description: "Premio al Mejor Artículo de Estudiante por la contribución '5G radio resource allocation for communication and computation offloading', presentada en EuCNC & 6G Summit 2023."
+  date: "2023"
+
+- image: /images/awards/award.webp
+  title: "Mención de Honor (Congreso Internacional ITNAC 2022)"
+  subtitle: "International award"
+  path:
+  author:
+    - Maryam Masoumi
+    - Ignacio de Miguel
+    - Ramón J. Durán Barroso
+    - Lidia Ruiz
+    - Fabrizio G. Brasca
+    - Gianluca Rizzi
+    - Noemí Merayo
+    - Juan Carlos Aguado
+    - Patricia Fernández
+    - Rubén M. Lorenzo
+    - Evaristo J. Abril
+  description: "Mención de Honor a la contribución 'Dynamic online VNF placement with different protection schemes in a MEC environment', presentada en 32nd International Telecommunication Networks and Applications Conference (ITNAC) 2022."
+  date: "2022"
+
+- image: /images/awards/award.webp
   title: "Segundo puesto en el concurso internacional Renault TwizyContest 2020."
   subtitle: "Premio internacional"
   path: https://www.castillayleoneconomica.es/el-equipo-de-la-universidad-de-valladolid-consigue-el-segundo-premio-en-la-final-internacion/
@@ -226,23 +279,3 @@
     - Judith Redoli Granados (Tutora)
   description: "Premio Innovación y Desarrollo 1997 en el área de Tecnologías de la Información, al Proyecto Fin de Carrera realizado por Ignacio de Miguel Jiménez bajo el título «Diseño del Canal de Retorno de una Red de Televisión por Cable», tutorizado por Judith Redoli Granados. Otorgado por la Consejería de Industria, Comercio y Turismo de la Junta de Castilla y León, la Confederación de Organizaciones Empresariales de Castilla y León, la Universidad de Valladolid, y la Cámara Oficial de Comercio e Industria de Valladolid"
   date: "1997"
-
-- image: /images/awards/award.webp
-  title: "Primer Premio en categoría de talento joven de la IV Gala de Automoción y Movilidad de Castilla y León, al Proyecto Fin de Grado «Diseño y despliegue de una red móvil 5G privada Standalone (SA) basada en software libre»"
-  subtitle: "Premio regional"
-  path: https://www.facyl.es/iv-gala-automocion-y-mov-cyl/
-  author:
-    - Diego García Hernández
-    - Juan Carlos Aguado Manzano (Tutor)
-  description: "Primer Premio en categoría de talento joven de la IV Gala de Automoción y Movilidad de Castilla y León, al Proyecto Fin de Carrera realizado Diego García Hernández bajo el título «Diseño y despliegue de una red móvil 5G privada Standalone (SA) basada en software libre», tutorizado por Juan Carlos Aguado Manzano. Los premios, que cuentan con el patrocinio institucional del Instituto para la Competitividad Empresarial de Castilla y León (ICECYL), CAJAMAR, Adecco y ENERJOIN, y la colaboración de BENTELER y Streparava"
-  date: "2026"
-
-- image: /images/awards/award.webp
-  title: "Premio a Trabajo Fin de Grado 'Valladolid, Ciudad Inteligente y Climáticamente Neutra' 2025, al Proyecto Fin de Grado «Implementación de una red 5G con una SDR BladeRF y su entorno de experimentación»"
-  subtitle: "Premio local"
-  path: https://fundacion.uva.es/noticias/premios-tfg-tfm-2025/
-  author:
-    - Lorena Gómez Diego
-    - Juan Carlos Aguado Manzano (Tutor)
-  description: "Premios a Trabajos Fin de Grado y Fin de Máster 'Valladolid, Ciudad Inteligente y Climáticamente Neutra' 2025 entregados por el Ayuntamiento de Valladolid y la Universidad de Valladolid, con la colaboración de la Agencia de Desarrollo e Innovación y de la Fundación UVa. El Segundo Premio Accésit fue galardonado al Proyecto Fin de Carrera realizado Lorena Gómez Diego bajo el título «Implementación de una red 5G con una SDR BladeRF y su entorno de experimentación», tutorizado por Juan Carlos Aguado Manzano" 
-  date: "2025"

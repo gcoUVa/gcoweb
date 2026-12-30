@@ -1,6 +1,6 @@
 ---
-title: "Redes ópticas"
-description: "Avances en redes"
+title: "Redes de comunicaciones ópticas"
+description: "Tecnologías y arquitecturas de red inteligentes"
 order: 1
 lang: es
 image: "/images/research/featured-optical.jpg"
@@ -24,7 +24,7 @@ listing:
 
 ## Visión general
 
-Optical networks are very nice. 
+GCO-UVa investiga el diseño, análisis y optimización de redes de comunicaciones ópticas, desde las redes de acceso basadas en tecnologías PON hasta las redes de transporte de altas prestaciones. Sus líneas de trabajo abarcan arquitecturas de red flexibles y reconfigurables, redes ópticas inteligentes, integración con tecnologías SDN y computación en la nube y en el borde (*edge computing*), así como el desarrollo de soluciones para mejorar la capacidad, eficiencia, escalabilidad y calidad de servicio de las futuras infraestructuras de comunicaciones.
 
 ## Noticias destacadas
 

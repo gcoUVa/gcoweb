@@ -1,6 +1,6 @@
 ---
 title: "Radiocommunications"
-description: "Advancing radiocommunications"
+description: "Radio and localization technologies"
 order: 3
 lang: en
 image: "/images/research/featured-radiocommunications.jpg"
@@ -23,7 +23,7 @@ listing:
 
 ## Overview
 
-Radiocommunications are very nice. 
+GCO-UVa conducts research in the field of radiocommunications, focusing on the analysis, characterization and evaluation of wireless systems. Its research activities include electromagnetic field measurement and assessment, dosimetry and the study of exposure to non-ionizing radiation, as well as the design and analysis of wireless localization systems and communication techniques based on MIMO technologies. These activities contribute to the development of more efficient and reliable wireless communication systems tailored to a wide range of environments and applications.
 
 ## Featured news
 

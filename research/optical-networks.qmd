@@ -1,6 +1,6 @@
 ---
-title: "Optical Networks"
-description: "Advancing optical fiber telecommunication networks"
+title: "Optical Communication Networks"
+description: "Intelligent network technologies and architectures"
 order: 1
 lang: en
 image: "/images/research/featured-optical.jpg"
@@ -23,7 +23,7 @@ listing:
 
 ## Overview
 
-Optical networks are very nice. 
+GCO-UVa researches the design, analysis and optimization of optical communication networks, ranging from access networks based on PON technologies to high-performance optical transport networks. Its research focuses on flexible and reconfigurable network architectures, intelligent optical networks, integration with SDN technologies and cloud and edge computing, as well as the development of solutions to improve the capacity, efficiency, scalability and quality of service of future communication infrastructures. 
 
 ## Featured news
 

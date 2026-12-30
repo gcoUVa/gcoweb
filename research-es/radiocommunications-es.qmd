@@ -1,6 +1,6 @@
 ---
 title: "Radiocomunicaciones"
-description: "Avances en radiocomunicaciones"
+description: "Tecnologías de radio y localización"
 order: 3
 lang: es
 image: "/images/research/featured-radiocommunications.jpg"
@@ -24,7 +24,7 @@ listing:
 
 ## Visión general
 
-Radiocommunications are very nice. 
+GCO-UVa desarrolla investigación en el ámbito de las radiocomunicaciones, abordando el análisis, caracterización y evaluación de sistemas inalámbricos. Sus líneas de trabajo incluyen la medida y evaluación de campos electromagnéticos, la dosimetría y el estudio de la exposición a radiaciones no ionizantes, así como el diseño y análisis de sistemas de localización inalámbrica y técnicas de comunicación basadas en tecnologías MIMO. Estas actividades contribuyen al desarrollo de sistemas de comunicación inalámbrica más eficientes, fiables y adaptados a diferentes entornos y aplicaciones.
 
 ## Noticias destacadas
 

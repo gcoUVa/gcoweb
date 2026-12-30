@@ -1,6 +1,6 @@
 ---
 title: "Innovación en Educación"
-description: "Avances en los procesos de enseñanza-aprendizaje"
+description: "Tecnologías y metodologías para el aprendizaje"
 order: 5
 lang: es
 image: "/images/research/featured-innovation.jpg"
@@ -24,7 +24,7 @@ listing:
 
 ## Visión general
 
-PENDIENTE DE TRADUCIR
+GCO-UVa desarrolla actividades de investigación e innovación orientadas a la mejora de los procesos de enseñanza y aprendizaje mediante la incorporación de tecnologías digitales. Sus líneas de trabajo incluyen el diseño y desarrollo de herramientas y plataformas de apoyo educativo, la creación de recursos y materiales docentes innovadores, y la aplicación de metodologías que favorezcan un aprendizaje más interactivo, accesible y personalizado. Estas iniciativas buscan aprovechar el potencial de las tecnologías de la información y la comunicación para enriquecer la experiencia educativa y mejorar la calidad de la enseñanza.
 
 ## Noticias destacadas
 
