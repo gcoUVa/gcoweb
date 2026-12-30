@@ -75,8 +75,8 @@ listing:
 
 
 ::::: {.content-visible when-profile="en"}
-<p align="center" style="font-size:30px; font-weight:bold;">Welcome to the GCO-UVa Website</p>
-<p align="center" style="font-size:24px;">Research on Telecommunication Networks and Applications</p>
+<p align="center" style="font-size:30px; font-weight:bold;">Optical Communications Group (GCO-UVa)</p>
+<p align="center" style="font-size:24px;"><I>Research and innovation in communications<br> and digital technologies</I></p>
 <p align="center" style="font-size:24px;">Universidad de Valladolid (Spain)</p>
 
 ::: {.button}
@@ -84,8 +84,8 @@ listing:
 :::
 :::::
 ::::: {.content-visible when-profile="es"}
-<p align="center" style="font-size:30px; font-weight:bold;">Bienvenidos al sitio web del GCO-UVa</p>
-<p align="center" style="font-size:24px;">Investigación en Redes de Telecomunicaciones y Aplicaciones</p>
+<p align="center" style="font-size:30px; font-weight:bold;">Grupo de Comunicaciones Ópticas (GCO-UVa)</p>
+<p align="center" style="font-size:24px;"><I>Investigación e innovación en comunicaciones<br> y tecnologías digitales</I></p>
 <p align="center" style="font-size:24px;">Universidad de Valladolid (España)</p>
 
 ::: {.button}
@@ -96,7 +96,8 @@ listing:
 :::
 
 ::: {.g-col-12 .g-col-md-5}
-[![](//images/logogco_transparente.png)](about.qmd){fig-align="center"}
+<!----[![](//images/logogco_transparente.png)](about.qmd){fig-align="center"}--->
+[![](//images/GCO-UVa_research_areas.png)](about.qmd){fig-align="center"}
 :::
 
 :::
