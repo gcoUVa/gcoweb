@@ -1,7 +1,7 @@
 ---
 title: "Acerca del GCO"
-subtitle: "Investigación sobre redes y aplicaciones de telecomunicaciones"
-lang: en
+subtitle: "Investigación e innovación en comunicaciones y tecnologías digitales"
+lang: es
 page-layout: full
 ---
 

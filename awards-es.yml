@@ -17,10 +17,10 @@
     - Juan Carlos Aguado Manzano (Tutor)
   description: "Premios a Trabajos Fin de Grado y Fin de Máster 'Valladolid, Ciudad Inteligente y Climáticamente Neutra' 2025 entregados por el Ayuntamiento de Valladolid y la Universidad de Valladolid, con la colaboración de la Agencia de Desarrollo e Innovación y de la Fundación UVa. El Segundo Premio Accésit fue galardonado al Proyecto Fin de Carrera realizado Lorena Gómez Diego bajo el título «Implementación de una red 5G con una SDR BladeRF y su entorno de experimentación», tutorizado por Juan Carlos Aguado Manzano" 
   date: "2025"
-  
+
 - image: /images/awards/award.webp
   title: "Premio al Mejor Artículo de Estudiante (EuCNC & 6G Summit 2023)"
-  subtitle: "International award"
+  subtitle: "Premio internacional"
   path:
   author:
     - Catalina Stan
@@ -34,7 +34,7 @@
 
 - image: /images/awards/award.webp
   title: "Mención de Honor (Congreso Internacional ITNAC 2022)"
-  subtitle: "International award"
+  subtitle: "Premio internacional"
   path:
   author:
     - Maryam Masoumi

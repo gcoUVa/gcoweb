@@ -1,6 +1,6 @@
 ---
 title: "About GCO"
-subtitle: "Research on Telecommunication Networks and Applications"
+subtitle: "Research and innovation in communications and digital technologies"
 lang: en
 page-layout: full
 ---

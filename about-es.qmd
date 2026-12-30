@@ -1,6 +1,6 @@
 ---
 title: "Acerca del GCO"
-subtitle: "Investigación sobre redes y aplicaciones de telecomunicaciones"
+subtitle: "Investigación e innovación en comunicaciones y tecnologías digitales"
 lang: es
 page-layout: full
 ---
@@ -14,7 +14,7 @@ El **Grupo de Comunicaciones Ópticas (GCO-UVa)** de la **[Universidad de Vallad
 
 Actualmente, la investigación del grupo se centra en cinco áreas principales: **comunicaciones y redes ópticas**, **comunicaciones vehiculares y sistemas inteligentes de transporte**, **radiocomunicaciones**, **tecnologías de rehabilitación y salud digital**, e **innovación educativa**. Junto con su investigación tecnológica, el grupo ha mantenido un firme compromiso con la mejora de los **procesos de enseñanza y aprendizaje**, mediante proyectos orientados al desarrollo de software de apoyo educativo y a la mejora de los materiales docentes.
 
-**Contacto:** Prof. Evaristo J. Abril <ejabril@tel.uva.es>
+**Contacto:** Prof. Evaristo J. Abril: <ejabril@tel.uva.es>
 
 <p align="right">[Más detalles »](/more-about-es.qmd)</p>
 
