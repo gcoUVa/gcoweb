@@ -1,0 +1,30 @@
+---
+title: "GCO-UVa presents ONOFRE-4 results at ICTON 2026"
+subtitle: "Three research papers presented at ICTON international conference"
+lang: es
+image: https://onofre4.tel.uva.es/news/260712_icton/featured_hu1c2bcd6de41f58d3583bb6271074ccbb_4613791_720x2500_fit_q90_h2_lanczos.webp
+description: "Evaristo Abril, Ramón J. Durán Barroso, Noemí Merayo, and Ignacio de Miguel from the Universidad de Valladolid (UVa) attended ICTON 2026, the 26th International Conference on Transparent Optical Networks, held in Prague, Czech Republic, from 12 to 16 July 2026"
+date: "2026-07-16"
+categories: [Project, Conference, Optical]
+link-external-newwindow: true
+---
+
+![](https://onofre4.tel.uva.es/news/260712_icton/featured_hu1c2bcd6de41f58d3583bb6271074ccbb_4613791_720x2500_fit_q90_h2_lanczos.webp)
+
+Evaristo Abril, Ramón J. Durán Barroso, Noemí Merayo, and Ignacio de Miguel from the Universidad de Valladolid (UVa) attended ICTON 2026, the 26th International Conference on Transparent Optical Networks, held in Prague, Czech Republic, from 12 to 16 July 2026.
+
+During the conference, three research papers from our team were presented showcasing recent results from the ONOFRE-4 project, focused on optical access and transport networks as well as network security:
+
+- “A DRL-Based Approach for Efficient Bandwidth Management in 10G-EPON Networks”
+- “Secure Multipath Routing in Elastic Optical Networks: Modeling and Performance Analysis” - A joint work with Pontificia Universidad Católica de Valparaíso (PUCV), Chile.
+- “Performance Evaluation of Modulation Format and Mode-Group Allocation Approaches across Multiple Network Topologies in MGDM-WDM Networks” - A joint work with four Chilean universities: Pontificia Universidad Católica de Valparaíso (PUCV), Universidad Técnica Federico Santa María (UTFSM), Universidad Adolfo Ibáñez, and Universidad de Concepción.
+
+It was a great opportunity to present our latest research, exchange ideas with the international optical networking community, and strengthen collaborations.
+
+More details: <https://icton2026.ufe.cz/en/about/>
+
+![](https://onofre4.tel.uva.es/news/20241204_concesion_ayudas/featured_huc42becb747592e49adedbc9dc8a230a7_516970_720x2500_fit_q90_h2_lanczos_3.webp)
+
+<!--Include social share buttons-->
+
+{{< include /files-includes/_socialshare.qmd >}}

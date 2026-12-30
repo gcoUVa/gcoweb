@@ -1,0 +1,22 @@
+---
+title: "Diego García Hernández recibe el primer premio en la IV edición de los Premios de Automoción y Movilidad"
+subtitle: "El premio reconoce su TFG, 'Despliegue de Network Slicing y Edge Computing en una maqueta 5G', tutorizado por Juan Carlos Aguado."
+lang: es
+image: https://onofre4.tel.uva.es/news/261116_ivpam/featured_hu01593e8e4d69e2434125b682d9359aad_362878_720x2500_fit_q90_h2_lanczos.webp
+description: "El 16 de noviembre de 2026, Diego García Hernández recibió el primer premio en la categoría Talento Joven de la IV edición de los Premios de Automoción y Movilidad. El premio reconoce su trabajo de fin de grado, 'Despliegue de Network Slicing y Edge Computing en una maqueta 5G', tutorizado por Juan Carlos Aguado en el marco del proyecto ONOFRE-4."
+date: "2026-11-26"
+categories: [Proyecto, Premio, Vehicular]
+link-external-newwindow: true
+---
+
+![](https://onofre4.tel.uva.es/news/261116_ivpam/featured_hu01593e8e4d69e2434125b682d9359aad_362878_720x2500_fit_q90_h2_lanczos.webp)
+
+El 16 de noviembre de 2026, Diego García Hernández recibió el primer premio en la categoría Talento Joven de la IV edición de los Premios de Automoción y Movilidad. El premio reconoce su trabajo de fin de grado, 'Despliegue de Network Slicing y Edge Computing en una maqueta 5G', tutorizado por Juan Carlos Aguado en el marco del proyecto ONOFRE-4. Su trabajo se centra en la implantación de las tecnologías de *network slicing* y *edge computing* en un banco de pruebas de 5G, abordando dos capacidades clave de las redes móviles de próxima generación. Este fantástico logro reconoce el talento joven y la innovación en el ámbito del 5G y las comunicaciones móviles.
+
+Más información: <https://www.castillayleoneconomica.es/antolin-horse-michelin-ganan-iv-premios-automocion-movilidad-castilla-leon/>
+
+![](https://onofre4.tel.uva.es/news/20241204_concesion_ayudas/featured_huc42becb747592e49adedbc9dc8a230a7_516970_720x2500_fit_q90_h2_lanczos_3.webp)
+
+<!--Include social share buttons-->
+
+{{< include /files-includes/_socialshare.qmd >}}

@@ -1,0 +1,22 @@
+---
+title: "Diego García Hernández receives first prize at the IV edición de los Premios de Automoción y Movilidad"
+subtitle: "The award recognizes his Bachelor’s Thesis, 'Despliegue de Network Slicing y Edge Computing en una maqueta 5G', supervised by Juan Carlos Aguado."
+lang: es
+image: https://onofre4.tel.uva.es/news/261116_ivpam/featured_hu01593e8e4d69e2434125b682d9359aad_362878_720x2500_fit_q90_h2_lanczos.webp
+description: "On 16 November 2026, Diego García Hernández received first prize in the Young Talent category at the 'IV edición de los Premios de Automoción y Movilidad'. The award recognizes his Bachelor’s Thesis, 'Despliegue de Network Slicing y Edge Computing en una maqueta 5G', supervised by Juan Carlos Aguado within the framework of the ONOFRE-4 project."
+date: "2026-11-26"
+categories: [Project, Award, Vehicular]
+link-external-newwindow: true
+---
+
+![](https://onofre4.tel.uva.es/news/261116_ivpam/featured_hu01593e8e4d69e2434125b682d9359aad_362878_720x2500_fit_q90_h2_lanczos.webp)
+
+On 16 November, Diego García Hernández received first prize in the Young Talent category at the 'IV edición de los Premios de Automoción y Movilidad'. The award recognizes his Bachelor’s Thesis, 'Despliegue de Network Slicing y Edge Computing en una maqueta 5G', supervised by Juan Carlos Aguado within the framewok of the ONOFRE-4 project. His work focuses on the deployment of Network Slicing and Edge Computing technologies in a 5G testbed, addressing two key capabilities of next-generation mobile networks. This fantastic achievement recognizes young talent and innovation in 5G and mobile communications.
+
+More details: <https://www.castillayleoneconomica.es/antolin-horse-michelin-ganan-iv-premios-automocion-movilidad-castilla-leon/>
+
+![](https://onofre4.tel.uva.es/news/20241204_concesion_ayudas/featured_huc42becb747592e49adedbc9dc8a230a7_516970_720x2500_fit_q90_h2_lanczos_3.webp)
+
+<!--Include social share buttons-->
+
+{{< include /files-includes/_socialshare.qmd >}}

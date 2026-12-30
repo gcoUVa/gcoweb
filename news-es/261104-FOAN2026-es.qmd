@@ -1,0 +1,26 @@
+---
+title: "Noemí Merayo participa en FOAN 2026"
+subtitle: "Presentó una ponencia sobre el diagnóstico automatizado de fallos en redes GPON."
+lang: es
+image: https://onofre4.tel.uva.es/news/261103_foan/featured_hu9723acbc0c55e45bb1bdf45f5c92a05a_174487_720x2500_fit_q90_h2_lanczos.webp
+description: "El miércoles 4 de noviembre, Noemí Merayo presentó la ponencia 'Automated Fault Diagnosis in Gigabit Passive Optical Networks Using Cascaded Neural Network Models' en el congreso internacional FOAN 2026, celebrado del 3 al 5 de noviembre en Pisa, Italia."
+date: "2026-11-04"
+categories: [Proyecto, Congreso, Óptica]
+link-external-newwindow: true
+---
+
+![](https://onofre4.tel.uva.es/news/261103_foan/featured_hu9723acbc0c55e45bb1bdf45f5c92a05a_174487_720x2500_fit_q90_h2_lanczos.webp)
+
+El miércoles 4 de noviembre, Noemí Merayo presentó la ponencia 'Automated Fault Diagnosis in Gigabit Passive Optical Networks Using Cascaded Neural Network Models' en el congreso internacional *at the *14th International Workshop on Fiber Optics in Access Networks* (FOAN 2026), celebrado del 3 al 5 de noviembre en Pisa, Italia.
+
+El trabajo presentó una solución basada en inteligencia artificial para la monitorización y el diagnóstico de fallos en redes ópticas pasivas (PON), que combina la reflectometría óptica en el dominio del tiempo (OTDR) con una arquitectura de red neuronal en cascada. El enfoque propuesto tiene como objetivo automatizar la detección y el diagnóstico de fallos en redes ópticas GPON.
+
+La presentación mostró los resultados de la investigación desarrollada en la Universidad de Valladolid en el marco del proyecto ONOFRE-4.
+
+Más información: <https://foan.info/>
+
+![](https://onofre4.tel.uva.es/news/20241204_concesion_ayudas/featured_huc42becb747592e49adedbc9dc8a230a7_516970_720x2500_fit_q90_h2_lanczos_3.webp)
+
+<!--Include social share buttons-->
+
+{{< include /files-includes/_socialshare.qmd >}}

@@ -10,6 +10,8 @@
   {
     "listing": "/research-es/optical-networks-es.html",
     "items": [
+      "/news-es/261104-FOAN2026-es.html",
+      "/news-es/260716-ICTON2026-es.html",
       "/news-es/251001-pub-optimizing-road-size-es.html",
       "/news-es/250125-C4CPS-workshop-es.html",
       "/news-es/241204-onofre4-grants-es.html"
@@ -26,25 +28,11 @@
     ]
   },
   {
-    "listing": "/more-news-es.html",
+    "listing": "/news-es.html",
     "items": [
-      "/news-es/251001-pub-optimizing-road-size-es.html",
-      "/news-es/250125-C4CPS-workshop-es.html",
-      "/news-es/241204-onofre4-grants-es.html"
-    ]
-  },
-  {
-    "listing": "/latest-projects-es.html",
-    "items": []
-  },
-  {
-    "listing": "/index.html",
-    "items": [
-      "/research-es/optical-networks-es.html",
-      "/research-es/vehicular-communications-es.html",
-      "/research-es/radiocommunications-es.html",
-      "/research-es/rehabilitation-technologies-es.html",
-      "/research-es/innovation-on-education-es.html",
+      "/news-es/261126-award-Diego-Garcia-es.html",
+      "/news-es/261104-FOAN2026-es.html",
+      "/news-es/260716-ICTON2026-es.html",
       "/news-es/251001-pub-optimizing-road-size-es.html",
       "/news-es/250125-C4CPS-workshop-es.html",
       "/news-es/241204-onofre4-grants-es.html"
@@ -55,8 +43,31 @@
     "items": []
   },
   {
-    "listing": "/news-es.html",
+    "listing": "/index.html",
     "items": [
+      "/research-es/optical-networks-es.html",
+      "/research-es/vehicular-communications-es.html",
+      "/research-es/radiocommunications-es.html",
+      "/research-es/rehabilitation-technologies-es.html",
+      "/research-es/innovation-on-education-es.html",
+      "/news-es/261126-award-Diego-Garcia-es.html",
+      "/news-es/261104-FOAN2026-es.html",
+      "/news-es/260716-ICTON2026-es.html",
+      "/news-es/251001-pub-optimizing-road-size-es.html",
+      "/news-es/250125-C4CPS-workshop-es.html",
+      "/news-es/241204-onofre4-grants-es.html"
+    ]
+  },
+  {
+    "listing": "/latest-projects-es.html",
+    "items": []
+  },
+  {
+    "listing": "/more-news-es.html",
+    "items": [
+      "/news-es/261126-award-Diego-Garcia-es.html",
+      "/news-es/261104-FOAN2026-es.html",
+      "/news-es/260716-ICTON2026-es.html",
       "/news-es/251001-pub-optimizing-road-size-es.html",
       "/news-es/250125-C4CPS-workshop-es.html",
       "/news-es/241204-onofre4-grants-es.html"
@@ -79,6 +90,7 @@
   {
     "listing": "/research-es/vehicular-communications-es.html",
     "items": [
+      "/news-es/261126-award-Diego-Garcia-es.html",
       "/news-es/251001-pub-optimizing-road-size-es.html",
       "/news-es/250125-C4CPS-workshop-es.html",
       "/news-es/241204-onofre4-grants-es.html"

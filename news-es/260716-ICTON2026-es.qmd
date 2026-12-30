@@ -1,0 +1,30 @@
+---
+title: "GCO-UVa presenta resultados de ONOFRE-4 en ICTON 2026"
+subtitle: "Tres trabajos de investigación presentados en la conferencia internacional ICTON"
+lang: es
+image: https://onofre4.tel.uva.es/news/260712_icton/featured_hu1c2bcd6de41f58d3583bb6271074ccbb_4613791_720x2500_fit_q90_h2_lanczos.webp
+description: "Evaristo Abril, Ramón J. Durán Barroso, Noemí Merayo e Ignacio de Miguel, de la Universidad de Valladolid (UVa), asistieron al congreso internacional ICTON 2026, celebrado en Praga, República Checa, del 12 al 16 de julio de 2026."
+date: "2026-07-16"
+categories: [Proyecto, Congreso, Óptica]
+link-external-newwindow: true
+---
+
+![](https://onofre4.tel.uva.es/news/260712_icton/featured_hu1c2bcd6de41f58d3583bb6271074ccbb_4613791_720x2500_fit_q90_h2_lanczos.webp)
+
+Evaristo Abril, Ramón J. Durán Barroso, Noemí Merayo e Ignacio de Miguel, de la Universidad de Valladolid (UVa), asistieron al congreso internacional ICTON 2026, *26th International Conference on Transparent Optical Networks*, celebrado en Praga, República Checa, del 12 al 16 de julio de 2026.
+
+Durante el congreso, se presentaron tres trabajos de investigación de nuestro equipo en los que se expusieron los resultados recientes del proyecto ONOFRE-4, centrado en las redes ópticas de acceso y transporte, así como en la seguridad de las redes:
+
+- “A DRL-Based Approach for Efficient Bandwidth Management in 10G-EPON Networks”
+- “Secure Multipath Routing in Elastic Optical Networks: Modeling and Performance Analysis” - Un trabajo conjunto con la Pontificia Universidad Católica de Valparaíso (PUCV), Chile.
+- “Performance Evaluation of Modulation Format and Mode-Group Allocation Approaches across Multiple Network Topologies in MGDM-WDM Networks” - Un trabajo conjunto con cuatro universidades chilenas: Pontificia Universidad Católica de Valparaíso (PUCV), Universidad Técnica Federico Santa María (UTFSM), Universidad Adolfo Ibáñez, and Universidad de Concepción.
+
+Fue una magnífica oportunidad para presentar nuestras últimas investigaciones, intercambiar ideas con la comunidad internacional especializada en redes ópticas y reforzar las colaboraciones.
+
+Más información: <https://icton2026.ufe.cz/en/about/>
+
+![](https://onofre4.tel.uva.es/news/20241204_concesion_ayudas/featured_huc42becb747592e49adedbc9dc8a230a7_516970_720x2500_fit_q90_h2_lanczos_3.webp)
+
+<!--Include social share buttons-->
+
+{{< include /files-includes/_socialshare.qmd >}}

@@ -10,6 +10,8 @@
   {
     "listing": "/research/optical-networks.html",
     "items": [
+      "/news/261104-FOAN2026.html",
+      "/news/260716-ICTON2026.html",
       "/news/251001-pub-optimizing-road-size.html",
       "/news/250125-C4CPS-workshop.html",
       "/news/241204-onofre4-grants.html"
@@ -26,20 +28,15 @@
     ]
   },
   {
-    "listing": "/more-news.html",
+    "listing": "/news.html",
     "items": [
+      "/news/261126-award-Diego-Garcia.html",
+      "/news/261104-FOAN2026.html",
+      "/news/260716-ICTON2026.html",
       "/news/251001-pub-optimizing-road-size.html",
       "/news/250125-C4CPS-workshop.html",
       "/news/241204-onofre4-grants.html"
     ]
-  },
-  {
-    "listing": "/latest-projects.html",
-    "items": []
-  },
-  {
-    "listing": "/awards.html",
-    "items": []
   },
   {
     "listing": "/index.html",
@@ -49,14 +46,28 @@
       "/research/radiocommunications.html",
       "/research/rehabilitation-technologies.html",
       "/research/innovation-on-education.html",
+      "/news/261126-award-Diego-Garcia.html",
+      "/news/261104-FOAN2026.html",
+      "/news/260716-ICTON2026.html",
       "/news/251001-pub-optimizing-road-size.html",
       "/news/250125-C4CPS-workshop.html",
       "/news/241204-onofre4-grants.html"
     ]
   },
   {
-    "listing": "/news.html",
+    "listing": "/awards.html",
+    "items": []
+  },
+  {
+    "listing": "/latest-projects.html",
+    "items": []
+  },
+  {
+    "listing": "/more-news.html",
     "items": [
+      "/news/261126-award-Diego-Garcia.html",
+      "/news/261104-FOAN2026.html",
+      "/news/260716-ICTON2026.html",
       "/news/251001-pub-optimizing-road-size.html",
       "/news/250125-C4CPS-workshop.html",
       "/news/241204-onofre4-grants.html"
@@ -79,6 +90,7 @@
   {
     "listing": "/research/vehicular-communications.html",
     "items": [
+      "/news/261126-award-Diego-Garcia.html",
       "/news/251001-pub-optimizing-road-size.html",
       "/news/250125-C4CPS-workshop.html",
       "/news/241204-onofre4-grants.html"
